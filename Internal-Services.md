@@ -1,5 +1,3 @@
-# NeoNetwork Internal Services
-
 ## AS4201270000 NeoNetwork Origin
 |Host:Port|Description|Access Control|
 |---------|-----------|--------------|
